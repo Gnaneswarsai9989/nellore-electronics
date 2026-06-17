@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N Electronics — Coming Soon | Nellore's Trusted Electronics Store</title>
+  <meta name="description" content="N Electronics — Nellore's trusted electronics store. Best Brands, Best Prices, Best Service. Smart TVs, Home Appliances, TV Service & Repair. Launching soon at www.nelloreelectronics.com" />
+  <meta property="og:title" content="N Electronics — Launching Soon" />
+  <meta property="og:description" content="Nellore's Trusted Electronics Store. Trust | Quality | Service. Coming soon!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Background -->
+  <div class="bg-grid"></div>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <main class="page-wrapper">
+
+    <!-- ── HEADER ── -->
+    <header class="site-header">
+      <div class="logo-wrap">
+        <div class="logo-image-box">
+          <img
+            src="logo.png"
+            alt="N Electronics Logo"
+            class="logo-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+          />
+          <svg class="logo-svg-fallback" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:none">
+            <rect width="60" height="60" rx="14" fill="#1A1A1A"/>
+            <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="28" fill="white">N</text>
+          </svg>
+        </div>
+        <!-- Logo text is embedded in the logo image above -->
+      </div>
+
+      <div class="header-center-tagline">
+        <span>Trust</span><span class="tag-dot">·</span>
+        <span>Quality</span><span class="tag-dot">·</span>
+        <span>Service</span>
+      </div>
+
+      <div class="header-badge">
+        <span class="pulse-dot"></span>
+        <span>Launching in 1 Week</span>
+      </div>
+    </header>
+
+    <div class="header-rule"></div>
+
+    <!-- ── HERO ── -->
+    <section class="hero">
+
+      <!-- Location pill -->
+      <div class="hero-eyebrow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="13" height="13">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+        <span>Nellore, Andhra Pradesh</span>
+      </div>
+
+      <!-- Main headline from flyer -->
+      <h1 class="hero-title">
+        <span class="title-sub">Nellore's</span>
+        <span class="title-main">Trusted</span>
+        <span class="title-label">Electronics Store</span>
+      </h1>
+
+      <!-- Tagline -->
+      <p class="hero-tagline">"Your Trust, Our Priority!"</p>
+
+      <!-- Sub headline -->
+      <div class="hero-pillrow">
+        <span class="hero-pill">Best Brands</span>
+        <span class="pill-sep">|</span>
+        <span class="hero-pill">Best Prices</span>
+        <span class="pill-sep">|</span>
+        <span class="hero-pill">Best Service</span>
+      </div>
+
+      <!-- Countdown Timer -->
+      <div class="countdown-wrap">
+        <div class="countdown-label">Website Launching In</div>
+        <div class="countdown" id="countdown">
+          <div class="countdown-unit" id="days-unit">
+            <div class="countdown-num" id="days">00</div>
+            <div class="countdown-text">Days</div>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-unit" id="hours-unit">
+            <div class="countdown-num" id="hours">00</div>
+            <div class="countdown-text">Hours</div>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-unit" id="minutes-unit">
+            <div class="countdown-num" id="minutes">00</div>
+            <div class="countdown-text">Minutes</div>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-unit" id="seconds-unit">
+            <div class="countdown-num" id="seconds">00</div>
+            <div class="countdown-text">Seconds</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Email Subscribe -->
+      <div class="subscribe-wrap">
+        <p class="subscribe-label">Get notified when we go live</p>
+        <form class="subscribe-form" id="subscribe-form" onsubmit="handleSubscribe(event)">
+          <div class="input-wrap">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            <input type="email" id="email-input" class="email-input" placeholder="Enter your email address" required autocomplete="email" />
+          </div>
+          <button type="submit" class="subscribe-btn" id="subscribe-btn">
+            <span class="btn-text">Notify Me</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </button>
+        </form>
+        <div class="subscribe-success" id="subscribe-success" style="display:none;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <span>You're on the list! We'll notify you soon. 🎉</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TRUST BADGES ── -->
+    <section class="features-strip">
+      <div class="feature-item">
+        <div class="feature-icon">✅</div>
+        <div class="feature-text">
+          <span class="feature-title">100% Genuine</span>
+          <span class="feature-sub">Authentic products only</span>
+        </div>
+      </div>
+      <div class="feature-divider"></div>
+      <div class="feature-item">
+        <div class="feature-icon">💰</div>
+        <div class="feature-text">
+          <span class="feature-title">Best Prices</span>
+          <span class="feature-sub">Every day low prices</span>
+        </div>
+      </div>
+      <div class="feature-divider"></div>
+      <div class="feature-item">
+        <div class="feature-icon">🚚</div>
+        <div class="feature-text">
+          <span class="feature-title">Door Delivery</span>
+          <span class="feature-sub">Fast &amp; safe delivery</span>
+        </div>
+      </div>
+      <div class="feature-divider"></div>
+      <div class="feature-item">
+        <div class="feature-icon">💳</div>
+        <div class="feature-text">
+          <span class="feature-title">Easy EMI</span>
+          <span class="feature-sub">Flexible payment options</span>
+        </div>
+      </div>
+      <div class="feature-divider"></div>
+      <div class="feature-item">
+        <div class="feature-icon">🔄</div>
+        <div class="feature-text">
+          <span class="feature-title">Exchange Offer</span>
+          <span class="feature-sub">Trade-in your old device</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="site-footer">
+      <div class="footer-rule"></div>
+
+      <!-- WhatsApp CTA (prominent) -->
+      <div class="wa-cta-row">
+        <div class="wa-label">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.532 5.853L.057 23.571a.5.5 0 0 0 .606.64l5.885-1.543A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.693-.506-5.231-1.39l-.375-.218-3.892 1.02 1.039-3.79-.24-.388A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+          </svg>
+          <span>WhatsApp Orders &amp; Enquiries</span>
+        </div>
+        <div class="wa-numbers">
+          <a href="https://wa.me/919989320062" target="_blank" rel="noopener noreferrer" class="wa-num" id="wa-num1">9989320062</a>
+          <span class="wa-num-sep">|</span>
+          <a href="https://wa.me/916304000624" target="_blank" rel="noopener noreferrer" class="wa-num" id="wa-num2">6304000624</a>
+        </div>
+      </div>
+
+      <!-- Social + web -->
+      <div class="footer-links-row">
+        <a href="https://www.nelloreelectronics.com" target="_blank" rel="noopener noreferrer" class="social-btn website" id="web-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17" height="17">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/>
+          </svg>
+          <span>www.nelloreelectronics.com</span>
+        </a>
+        <a href="https://www.instagram.com/nellore_electronics" target="_blank" rel="noopener noreferrer" class="social-btn instagram" id="ig-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+          </svg>
+          <span>Follow on Instagram</span>
+        </a>
+        <a href="https://wa.me/919989320062" target="_blank" rel="noopener noreferrer" class="social-btn whatsapp" id="wa-link" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.532 5.853L.057 23.571a.5.5 0 0 0 .606.64l5.885-1.543A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.693-.506-5.231-1.39l-.375-.218-3.892 1.02 1.039-3.79-.24-.388A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+          </svg>
+          <span>WhatsApp Us</span>
+        </a>
+      </div>
+
+      <p class="footer-copy">© 2026 N Electronics · Nellore Electronics · Sai Krupa Electronics · B.V. Nagar, Nellore 524004 · All rights reserved</p>
+
+      <p class="footer-credit">
+        Made with <span class="credit-heart">❤️</span> by
+        <a href="https://webrogs-zhob.vercel.app/" target="_blank" rel="noopener noreferrer" class="credit-link" id="webrogs-link">Webrogs</a>
+      </p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
